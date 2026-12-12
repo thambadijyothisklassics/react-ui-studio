@@ -1,0 +1,188 @@
+
+.lg7-section,
+.lg7-section * {
+  box-sizing: border-box;
+}
+
+.lg7-section {
+  min-height: 650px;
+  display: grid;
+  place-items: center;
+  padding: 45px 20px;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(
+    ellipse at center,
+    #300b0b,
+    #160909 55%,
+    #0c0606
+  );
+}
+
+.lg7-card {
+  position: relative;
+  width: min(100%, 850px);
+  min-height: 450px;
+  overflow: hidden;
+  border: 2px solid #ff3535;
+  border-radius: 16px;
+  background: #180909;
+  color: #fff;
+  box-shadow:
+    0 0 10px #ff3030,
+    0 0 35px rgba(255,0,0,.55),
+    inset 0 0 20px rgba(255,0,0,.2);
+}
+
+.lg7-diagonal {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    125deg,
+    #4b0909,
+    #ae1616 65%,
+    #ed3030
+  );
+  clip-path: polygon(
+    37% 0, 100% 0,
+    100% 100%, 89% 100%
+  );
+}
+
+.lg7-diagonal::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #ff4747;
+  clip-path: polygon(
+    37% 0, 37.4% 0,
+    89.4% 100%, 89% 100%
+  );
+}
+
+.lg7-welcome {
+  position: absolute;
+  top: 22%;
+  right: 4%;
+  width: 40%;
+  text-align: center;
+  z-index: 2;
+}
+
+.lg7-welcome h2 {
+  font-size: clamp(20px, 3vw, 34px);
+  margin: 0 0 10px;
+  font-weight: 800;
+}
+
+.lg7-welcome p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.lg7-form {
+  position: relative;
+  z-index: 3;
+  width: 43%;
+  padding: 55px 35px;
+  text-align: center;
+}
+
+.lg7-form h2 {
+  font-size: 30px;
+  margin: 0 0 35px;
+}
+
+.lg7-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 24px;
+  padding: 8px 0;
+}
+
+.lg7-input input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 14px;
+}
+
+.lg7-input input::placeholder {
+  color: #eee;
+}
+
+.lg7-input:focus-within {
+  border-color: #ff3838;
+  box-shadow: 0 5px 10px -8px #ff0000;
+}
+
+.lg7-submit {
+  width: 100%;
+  padding: 12px;
+  color: white;
+  border: 1px solid #ff4b4b;
+  border-radius: 30px;
+  background: linear-gradient(#ff3a3a,#580707);
+  cursor: pointer;
+  font-weight: 700;
+  transition: box-shadow .3s;
+}
+
+.lg7-submit:hover {
+  box-shadow: 0 0 22px #ff2222;
+}
+
+.lg7-switch {
+  font-size: 12px;
+  margin: 20px 0 5px;
+}
+
+.lg7-switch button,
+.lg7-forgot {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #ff4a4a;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.lg7-forgot {
+  color: white;
+}
+
+.lg7-message {
+  font-size: 12px;
+  color: #ff8888;
+}
+
+@media (max-width: 600px) {
+  .lg7-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .lg7-diagonal {
+    clip-path: polygon(
+      0 0, 100% 0,
+      100% 35%, 0 15%
+    );
+  }
+
+  .lg7-welcome {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 100%;
+    padding: 35px 15px;
+  }
+
+  .lg7-form {
+    width: 100%;
+    padding: 35px;
+  }
+}

@@ -1,0 +1,146 @@
+.lc4-section,
+.lc4-section * {
+  box-sizing: border-box;
+}
+
+.lc4-section {
+  min-height: 620px;
+  width: 100%;
+  background: #d0f500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 60px 0;
+  font-family: Arial, sans-serif;
+}
+
+.lc4-track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: max-content;
+}
+
+.lc4-card {
+  width: 290px;
+  height: 320px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  cursor: pointer;
+  background: #fff;
+  transition: transform .6s ease;
+  animation: lc4Enter .6s ease both;
+}
+
+.lc4-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.lc4-card.lc4-active {
+  width: 390px;
+  height: 465px;
+}
+
+.lc4-active img {
+  height: 62%;
+}
+
+.lc4-content {
+  padding: 22px;
+  text-align: left;
+  color: #151515;
+}
+
+.lc4-content h2 {
+  font-size: 29px;
+  line-height: 1.05;
+  max-width: 180px;
+  font-weight: 500;
+  margin: 0 0 30px;
+}
+
+.lc4-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.lc4-bottom span {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.lc4-bottom p {
+  max-width: 175px;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.lc4-dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.lc4-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: #0004;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.lc4-dots button.active {
+  width: 28px;
+  background: #161616;
+}
+
+@keyframes lc4Enter {
+  from {
+    opacity: .5;
+    transform: translateX(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .lc4-section {
+    min-height: 500px;
+  }
+
+  .lc4-card {
+    width: 150px;
+    height: 230px;
+  }
+
+  .lc4-card.lc4-active {
+    width: 270px;
+    height: 390px;
+  }
+
+  .lc4-content h2 {
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lc4-card {
+    animation: none;
+    transition: none;
+  }
+}

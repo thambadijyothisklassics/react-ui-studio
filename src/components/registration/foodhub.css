@@ -1,0 +1,357 @@
+.fh-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  min-height: 650px;
+  padding: 65px 5%;
+
+  background: #fcf5ed;
+  font-family: Arial, sans-serif;
+  color: #171717;
+}
+
+.fh-section * {
+  box-sizing: border-box;
+}
+
+.fh-layout {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 45px;
+
+  max-width: 1300px;
+  margin: auto;
+}
+
+.fh-decoration {
+  position: absolute;
+  z-index: -1;
+  background: linear-gradient(
+    135deg,
+    #ff4500,
+    #ffac49
+  );
+}
+
+.fh-decoration-one {
+  width: 320px;
+  height: 200px;
+  top: -120px;
+  left: -65px;
+  border-radius: 40% 60% 70% 30%;
+  transform: rotate(-25deg);
+}
+
+.fh-decoration-two {
+  width: 450px;
+  height: 230px;
+  bottom: -140px;
+  right: -100px;
+  border-radius: 60% 30% 40% 50%;
+  transform: rotate(-25deg);
+}
+
+.fh-brand {
+  position: relative;
+  text-align: center;
+}
+
+.fh-logo {
+  position: relative;
+  z-index: 2;
+}
+
+.fh-logo > svg {
+  color: #ff510b;
+}
+
+.fh-logo h2 {
+  font-family: "Segoe Script", cursive;
+  font-size: clamp(48px, 6vw, 85px);
+  font-style: italic;
+  line-height: 1.1;
+  letter-spacing: -4px;
+  margin: 0;
+  color: #141414;
+}
+
+.fh-logo h2 span {
+  color: #ff4d00;
+}
+
+.fh-logo-line {
+  width: 200px;
+  height: 5px;
+  margin: 12px auto;
+  background: #ff4d00;
+  border-radius: 50%;
+}
+
+.fh-logo p {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.fh-logo p span {
+  color: #ff4d00;
+}
+
+.fh-food-image {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  margin: 10px auto 0;
+  mix-blend-mode: multiply;
+
+  animation: fh-food-float 5s ease-in-out infinite;
+}
+
+.fh-form-wrapper {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 470px;
+  margin: auto;
+}
+
+.fh-orange-back {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 55px;
+  background: linear-gradient(
+    140deg,
+    #ff4500,
+    #ff9a32
+  );
+
+  transform: rotate(-7deg);
+  box-shadow: 0 20px 45px #ff5e0025;
+}
+
+.fh-form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 55px 35px 30px;
+
+  border: 2px solid #ffffff;
+  border-radius: 55px 45px 65px 45px;
+
+  background: #fbf9f8;
+  box-shadow: 0 20px 45px #a04c1910;
+}
+
+.fh-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.fh-heading h2 {
+  font-size: clamp(23px, 3vw, 31px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin: 0 0 15px;
+}
+
+.fh-heading p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.fh-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  min-height: 60px;
+  padding: 9px 14px;
+
+  background: white;
+  border: 1px solid #eeeeee;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px #00000006;
+
+  margin-bottom: 17px;
+  transition: box-shadow .25s;
+}
+
+.fh-input:focus-within {
+  box-shadow: 0 0 0 3px #ff510b20;
+  border-color: #ffb28f;
+}
+
+.fh-input-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+
+  width: 39px;
+  height: 39px;
+
+  background: linear-gradient(
+    135deg,
+    #ff7b00,
+    #ff3600
+  );
+
+  border-radius: 50%;
+  color: white;
+}
+
+.fh-input input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+
+  border: none;
+  background: transparent;
+  outline: none;
+
+  color: #333;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.fh-eye {
+  display: grid;
+  place-items: center;
+  border: none;
+  background: transparent;
+  color: #999;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.fh-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  margin-top: 12px;
+  padding: 15px 30px;
+
+  border: none;
+  border-radius: 50px;
+
+  background: linear-gradient(
+    135deg,
+    #ff7a00,
+    #ff3d00
+  );
+
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+  box-shadow: 0 8px 20px #ff510b30;
+  transition: transform .3s;
+}
+
+.fh-submit:hover {
+  transform: translateY(-4px);
+}
+
+.fh-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  width: 85%;
+  margin-top: 35px;
+  color: #ff510b;
+}
+
+.fh-bottom span {
+  flex: 1;
+  height: 1px;
+  background: #c5c5c5;
+}
+
+.fh-doodle {
+  position: absolute;
+  color: #ff8a45;
+  stroke-width: 1.2;
+  opacity: .6;
+}
+
+.fh-burger {
+  width: 85px;
+  height: 85px;
+  top: 20%;
+  left: 3%;
+  transform: rotate(-20deg);
+}
+
+.fh-pizza {
+  width: 90px;
+  height: 90px;
+  right: 2%;
+  bottom: 20%;
+  transform: rotate(20deg);
+}
+
+.fh-heart {
+  width: 35px;
+  height: 35px;
+  left: 45%;
+  top: 28%;
+  transform: rotate(-25deg);
+}
+
+.fh-message {
+  font-size: 13px;
+  color: #28774a;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@keyframes fh-food-float {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 800px) {
+  .fh-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .fh-section {
+    padding: 45px 25px;
+  }
+
+  .fh-food-image {
+    max-height: 300px;
+  }
+
+  .fh-form {
+    padding: 40px 25px 25px;
+  }
+
+  .fh-doodle {
+    opacity: .25;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fh-food-image {
+    animation: none;
+  }
+}

@@ -1,0 +1,284 @@
+.hr5-stage {
+  padding: 35px 5%;
+  color: #171717;
+  font-family: Arial, sans-serif;
+
+  background:
+    radial-gradient(
+      circle at 0% 0%,
+      #fff4eb,
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 100% 100%,
+      #f2dafa,
+      transparent 50%
+    ),
+    linear-gradient(
+      135deg,
+      #fffaf7,
+      #dcf9ee,
+      #eee0fa
+    );
+}
+
+.hr5-stage * {
+  box-sizing: border-box;
+}
+
+.hr5-panel {
+  position: relative;
+  max-width: 1300px;
+  margin: auto;
+  min-height: 650px;
+
+  border: 8px solid #ffffff88;
+  border-radius: 55px;
+
+  background: linear-gradient(
+    135deg,
+    #fff8f5,
+    #e1f7ef,
+    #f5e5fa
+  );
+
+  overflow: hidden;
+}
+
+.hr5-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 7%;
+}
+
+.hr5-logo {
+  font-size: 28px;
+}
+
+.hr5-logo span {
+  color: #7137e5;
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.hr5-nav nav {
+  display: flex;
+  gap: 35px;
+}
+
+.hr5-stage button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+.hr5-nav button {
+  color: #171717;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hr5-nav button:first-child {
+  color: #7137e5;
+}
+
+.hr5-body {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  align-items: center;
+  padding: 35px 7% 70px;
+  gap: 15px;
+}
+
+.hr5-copy h2 {
+  font-size: clamp(40px, 5.5vw, 75px);
+  line-height: 1.02;
+  letter-spacing: -2.5px;
+  font-weight: 750;
+  margin: 0 0 25px;
+}
+
+.hr5-copy h2 span {
+  display: block;
+  color: #7137e5;
+}
+
+.hr5-copy p {
+  max-width: 330px;
+  color: #737373;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.hr5-cta {
+  margin-top: 22px;
+  min-width: 200px;
+  padding: 18px 28px;
+
+  border-radius: 0 40px 0 40px;
+
+  color: #ffffff;
+  background: linear-gradient(
+    110deg,
+    #9429cf,
+    #5935ed
+  );
+
+  font-size: 13px;
+  box-shadow: 0 12px 25px #7b3fe520;
+  transition: transform 0.3s ease;
+}
+
+.hr5-cta:hover {
+  transform: translateY(-4px);
+}
+
+.hr5-visual {
+  position: relative;
+  padding: 25px;
+}
+
+.hr5-image-frame {
+  position: relative;
+  height: 460px;
+
+  border: 22px solid #e3d4f180;
+  border-radius: 38% 8% 38% 8%;
+
+  background: linear-gradient(
+    135deg,
+    #f5b8d4,
+    #a7a3f0,
+    #6ad9ed
+  );
+
+  overflow: hidden;
+}
+
+.hr5-image-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.hr5-social {
+  position: absolute;
+  display: grid;
+  place-items: center;
+
+  width: 45px;
+  height: 45px;
+
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 10px 25px #00000008;
+
+  font-size: 25px;
+  font-weight: 700;
+
+  animation: hr5-float 4s ease-in-out infinite;
+}
+
+.hr5-instagram {
+  left: 0;
+  top: 10%;
+  color: #ce4f99;
+}
+
+.hr5-facebook {
+  left: 45%;
+  bottom: 0;
+  color: #3984e5;
+  animation-delay: 0.7s;
+}
+
+.hr5-youtube {
+  right: -5px;
+  top: 50%;
+  color: #ed3030;
+  animation-delay: 1s;
+}
+
+.hr5-twitter {
+  left: -25%;
+  bottom: 10%;
+  color: #171717;
+  animation-delay: 1.5s;
+}
+
+.hr5-decoration {
+  position: absolute;
+  right: -10px;
+  top: 18%;
+  width: 160px;
+  height: 35px;
+  background: white;
+  border-radius: 0 40px 0 40px;
+}
+
+@keyframes hr5-float {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@media (max-width: 768px) {
+  .hr5-stage {
+    padding: 20px 12px;
+  }
+
+  .hr5-panel {
+    border-radius: 30px;
+    border-width: 5px;
+  }
+
+  .hr5-nav {
+    padding: 20px;
+  }
+
+  .hr5-nav nav {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .hr5-nav button {
+    font-size: 10px;
+  }
+
+  .hr5-body {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .hr5-image-frame {
+    height: 340px;
+    border-width: 12px;
+  }
+
+  .hr5-visual {
+    padding: 15px;
+  }
+
+  .hr5-twitter {
+    left: 0;
+    bottom: 10%;
+  }
+
+  .hr5-decoration {
+    width: 90px;
+    height: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hr5-social {
+    animation: none;
+  }
+
+  .hr5-cta {
+    transition: none;
+  }
+}

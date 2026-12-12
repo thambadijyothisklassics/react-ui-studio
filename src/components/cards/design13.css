@@ -1,0 +1,162 @@
+.pc13-section,
+.pc13-section * {
+  box-sizing: border-box;
+}
+
+.pc13-section {
+  background: #fff;
+  min-height: 530px;
+  padding: 75px 40px;
+  display: grid;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  color: #26312e;
+}
+
+.pc13-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.pc13-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.pc13-header span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pc13-header h2 {
+  font-size: clamp(26px, 4vw, 42px);
+  line-height: 1.15;
+  margin: 12px 0 0;
+}
+
+.pc13-header strong {
+  color: #829c35;
+}
+
+.pc13-header button,
+.pc13-copy button {
+  border: 0;
+  background: transparent;
+  color: #26312e;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 0;
+}
+
+.pc13-header button span,
+.pc13-copy button span {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #d1e58e;
+  font-size: 19px;
+}
+
+.pc13-grid {
+  display: flex;
+  gap: 16px;
+}
+
+.pc13-card {
+  position: relative;
+  min-width: 0;
+  flex: 1;
+  min-height: 290px;
+  border-radius: 30px;
+  background: #e7edd8;
+  overflow: hidden;
+  transition: flex .6s ease, background .4s;
+}
+
+.pc13-card:nth-child(2) {
+  background: #e0edb7;
+}
+
+.pc13-card.pc13-active {
+  flex: 1.5;
+}
+
+.pc13-copy {
+  position: relative;
+  z-index: 2;
+  padding: 25px;
+  width: 65%;
+  min-height: 290px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.pc13-copy h3 {
+  font-size: 23px;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+
+.pc13-copy p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #7c8973;
+  margin: 0 0 20px;
+}
+
+.pc13-copy button {
+  margin-top: auto;
+}
+
+.pc13-card img {
+  position: absolute;
+  right: 0;
+  top: 25px;
+  bottom: 25px;
+  width: 30%;
+  height: calc(100% - 50px);
+  object-fit: cover;
+  border-radius: 28px 0 0 28px;
+  transition: width .5s;
+}
+
+.pc13-active img {
+  width: 34%;
+}
+
+@media (max-width: 800px) {
+  .pc13-section {
+    padding: 45px 20px;
+  }
+
+  .pc13-grid {
+    flex-direction: column;
+  }
+
+  .pc13-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .pc13-header button {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pc13-card,
+  .pc13-card img {
+    transition: none;
+  }
+}

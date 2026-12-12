@@ -1,0 +1,9 @@
+import { useState } from 'react';
+import { Menu, Rocket, ArrowRight, CircleDot } from 'lucide-react';
+import './design22.css';
+const slides = ['Boost Your Startup', 'Launch Your Ideas', 'Build Your Future'];
+export default function Design22(){
+ const [active,setActive]=useState(0);
+ const [menu,setMenu]=useState(false);
+ return <section className="st22"><div className="st22-panel"><nav><strong><Rocket size={20}/> YOUR LOGO</strong><div className={menu?'st22-links open':'st22-links'}>{['About','Designers','Features','News'].map((s,i)=><button key={s} onClick={()=>setActive(i%3)}>{s}</button>)}</div><button aria-label="Toggle menu" aria-expanded={menu} onClick={()=>setMenu(!menu)}><Menu size={22}/></button></nav><svg className="st22-wave" viewBox="0 0 1000 550" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="st22g"><stop stopColor="#7225a9"/><stop offset="1" stopColor="#d73da9"/></linearGradient></defs><path fill="#e9c6e9" d="M0 0 C130 20 65 100 240 120 S330 240 490 185 S690 220 760 300 S850 450 1000 510 V550 H0Z"/><path fill="#c69bdf" d="M0 35 C100 60 95 150 230 155 S340 250 480 210 S650 220 740 330 S840 480 1000 550 H0Z"/><path fill="url(#st22g)" d="M0 125 C140 110 130 260 300 215 S420 260 540 245 S670 180 760 340 S860 490 1000 550 H0Z"/></svg><img className="st22-rocket" src={`${import.meta.env.BASE_URL}images/heroes/startup-rocket.png`} alt="Purple rocket"/>{[0,1,2,3,4].map(i=><i key={i} className={`st22-planet p${i}`}/>)}<div className="st22-copy"><h1 key={active}>{slides[active]}</h1><p>Turn bold ideas into reality. Build, launch and grow your business with confidence.</p><button onClick={()=>setActive((active+1)%3)}><CircleDot size={17}/> BOOST NOW <ArrowRight size={14}/></button></div><div className="st22-dots">{slides.map((s,i)=><button key={s} aria-label={s} aria-pressed={active===i} onClick={()=>setActive(i)}/>)}</div></div></section>
+}

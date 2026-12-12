@@ -1,0 +1,8 @@
+import { useState } from "react";
+import "./design12.css";
+const base = `${import.meta.env.BASE_URL}images/heroes/`;
+export default function HeroDesign12() {
+ const [notice,setNotice]=useState("");
+ const action=(label:string)=>setNotice(`${label} — UI preview`);
+ return (<section className="h12"><div className="panel"><nav><strong>◈ Recruvo</strong><div><a href="#" onClick={e=>{e.preventDefault();action("Products");}}>Products</a><a href="#" onClick={e=>{e.preventDefault();action("Integrations");}}>Integrations</a><a href="#" onClick={e=>{e.preventDefault();action("Pricing");}}>Pricing</a><a href="#" onClick={e=>{e.preventDefault();action("Resources");}}>Resources</a></div><button type="button" onClick={()=>action("Sign in") }>Sign in</button></nav><div className="stage"><img className="floating team" src={base+"hr-team.png"} alt="HR team"/><img className="floating worker" src={base+"hr-worker.png"} alt="Employee"/><span className="floating tile green">▣</span><span className="floating tile blue">♟</span><span className="floating tile orange">▰</span><div className="mark">⟳</div><small>The Future of Work Infrastructure</small><h1>The <em>Smart Way</em> to Run<br/>Modern HR Operations</h1><p>All-in-one HR platform to streamline recruitment, payroll,<br/> and employee management — built for modern teams.</p><form onSubmit={e=>{e.preventDefault();action("Get Started")}}><input type="email" required placeholder="Enter your work email..." aria-label="Work email"/><button>Get Started →</button></form><p className="trust">Trusted by 500+ Companies</p><div className="brands">Notion　 stripe　 Shopify　 HubSpot　 Slack<br/>Intercom　 cansaas　 Microsoft</div></div></div><p className="notice" role="status">{notice}</p></section>);
+}

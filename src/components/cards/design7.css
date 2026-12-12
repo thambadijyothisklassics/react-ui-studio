@@ -1,0 +1,155 @@
+.cd7-section {
+  background: #f8f8f8;
+  padding: 75px 6% 110px;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.cd7-section * {
+  box-sizing: border-box;
+}
+
+.cd7-heading {
+  text-align: center;
+  margin-bottom: 110px;
+}
+
+.cd7-heading h2 {
+  font-size: 38px;
+  font-weight: 750;
+  margin: 0;
+}
+
+.cd7-line {
+  width: 125px;
+  height: 3px;
+  margin: 18px auto;
+  background: linear-gradient(
+    90deg,
+    #269cbe,
+    #79c96c
+  );
+}
+
+.cd7-heading p {
+  max-width: 620px;
+  margin: auto;
+  color: #999;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.cd7-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 75px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.cd7-item {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+}
+
+.cd7-back {
+  position: absolute;
+  inset: 0;
+  border-radius: 30px;
+  transform: rotate(14deg);
+  z-index: -1;
+  transition: transform .4s;
+}
+
+.cd7-item:nth-child(2) .cd7-back {
+  transform: rotate(-14deg);
+}
+
+.cd7-card {
+  position: relative;
+  min-height: 290px;
+  padding: 85px 25px 40px;
+  background: #ffffff;
+  border-radius: 28px;
+  text-align: center;
+
+  box-shadow:
+    0 20px 35px #00000025,
+    0 0 30px #00000010;
+
+  transition: transform .4s;
+}
+
+.cd7-item:hover .cd7-card {
+  transform: translateY(-10px);
+}
+
+.cd7-item:hover .cd7-back {
+  transform: rotate(20deg);
+}
+
+.cd7-avatar {
+  position: absolute;
+  width: 95px;
+  height: 95px;
+  top: -48px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  object-fit: cover;
+  border-radius: 50%;
+  background: #eeeeee;
+}
+
+.cd7-card h3 {
+  font-size: clamp(23px, 2.4vw, 32px);
+  font-weight: 400;
+  margin: 0 0 5px;
+}
+
+.cd7-card > span {
+  font-size: 19px;
+  font-style: italic;
+}
+
+.cd7-card p {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 20px 0 0;
+}
+
+.cd7-star {
+  position: absolute;
+  width: 65px;
+  height: 65px;
+  left: 50%;
+  bottom: -32px;
+  transform: translateX(-50%);
+
+  display: grid;
+  place-items: center;
+
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 10px 25px #00000018;
+}
+
+@media (max-width: 900px) {
+  .cd7-grid {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 700px) {
+  .cd7-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    gap: 100px;
+  }
+
+  .cd7-heading {
+    margin-bottom: 90px;
+  }
+}

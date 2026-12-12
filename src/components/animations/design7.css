@@ -1,0 +1,301 @@
+.lt7-section,
+.lt7-section * {
+  box-sizing: border-box;
+}
+
+.lt7-section {
+  width: 100%;
+  padding: 65px 35px;
+  background: #d5f5b9;
+  font-family: Arial, sans-serif;
+  color: #171717;
+}
+
+.lt7-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 45px 65px;
+  border-radius: 22px;
+  background: #fdfdfd;
+}
+
+.lt7-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.lt7-eyebrow {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #ffffff;
+  border-radius: 30px;
+  color: #174a3e;
+  font-size: 10px;
+  font-weight: 700;
+  box-shadow: 0 3px 8px #0000000d;
+}
+
+.lt7-header h1 {
+  margin: 20px 0 15px;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+}
+
+.lt7-header p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #555555;
+}
+
+/* Timeline */
+
+.lt7-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.lt7-line {
+  position: absolute;
+  top: 12px;
+  bottom: 232px;
+  left: 50%;
+  width: 3px;
+  transform: translateX(-50%);
+  background: #dce9dd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.lt7-progress {
+  width: 100%;
+  background: #174a3e;
+  border-radius: 10px;
+  transition: height 1.2s ease-in-out;
+}
+
+/* Timeline rows */
+
+.lt7-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 80px minmax(0, 1fr);
+  align-items: start;
+  min-height: 210px;
+}
+
+.lt7-copy {
+  grid-column: 1;
+  grid-row: 1;
+  padding-top: 5px;
+  transition: transform 0.6s ease;
+}
+
+.lt7-reverse .lt7-copy {
+  grid-column: 3;
+}
+
+.lt7-marker {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* Animated circle */
+
+.lt7-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  background: #c3d9c3;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.5s ease;
+}
+
+.lt7-completed .lt7-dot {
+  background: #174a3e;
+}
+
+.lt7-active .lt7-dot {
+  background: #174a3e;
+  transform: scale(1.2);
+  animation: lt7Pulse 1.4s infinite;
+}
+
+/* Step text */
+
+.lt7-step-label {
+  padding: 7px 18px;
+  border: 0;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #174a3e;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 8px #0000000d;
+  transition: all 0.5s ease;
+}
+
+.lt7-active .lt7-step-label {
+  background: #174a3e;
+  color: #ffffff;
+}
+
+.lt7-copy h2 {
+  max-width: 280px;
+  font-size: 21px;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+  margin: 15px 0;
+}
+
+.lt7-copy p {
+  max-width: 300px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #555555;
+}
+
+/* Dashboard images */
+
+.lt7-visual {
+  grid-column: 3;
+  grid-row: 1;
+  height: 210px;
+  border-radius: 20px;
+  background: #afe17f;
+  overflow: hidden;
+  border-bottom: 3px solid #174a3e;
+  border-right: 3px solid #174a3e;
+  transition:
+    transform 0.7s ease,
+    box-shadow 0.7s ease,
+    opacity 0.7s ease;
+  opacity: 0.7;
+}
+
+.lt7-reverse .lt7-visual {
+  grid-column: 1;
+}
+
+.lt7-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+/* Active step animation */
+
+.lt7-active .lt7-visual {
+  opacity: 1;
+  transform: translateY(-5px) scale(1.035);
+  box-shadow: 0 15px 35px #174a3e25;
+  animation: lt7Reveal 0.8s ease both;
+}
+
+.lt7-active .lt7-visual img {
+  transform: scale(1.04);
+}
+
+.lt7-active .lt7-copy {
+  transform: translateY(-5px);
+}
+
+.lt7-active .lt7-copy h2 {
+  color: #174a3e;
+}
+
+@keyframes lt7Pulse {
+  0% {
+    box-shadow: 0 0 0 0 #174a3e60;
+  }
+
+  70% {
+    box-shadow: 0 0 0 12px #174a3e00;
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 #174a3e00;
+  }
+}
+
+@keyframes lt7Reveal {
+  from {
+    opacity: 0.65;
+    transform: translateY(12px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.035);
+  }
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+  .lt7-section {
+    padding: 25px 15px;
+  }
+
+  .lt7-container {
+    padding: 30px 20px;
+  }
+
+  .lt7-timeline {
+    gap: 35px;
+  }
+
+  .lt7-row {
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .lt7-line {
+    left: 15px;
+    bottom: 250px;
+  }
+
+  .lt7-marker {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .lt7-copy,
+  .lt7-reverse .lt7-copy {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .lt7-visual,
+  .lt7-reverse .lt7-visual {
+    grid-column: 2;
+    grid-row: 2;
+    height: 190px;
+  }
+
+  .lt7-copy h2 {
+    font-size: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lt7-section *,
+  .lt7-section *::before,
+  .lt7-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

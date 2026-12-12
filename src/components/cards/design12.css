@@ -1,0 +1,289 @@
+.price12-section {
+  position: relative;
+  min-height: 650px;
+  padding: 70px 5% 90px;
+  background: #eaeaea;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.price12-section * {
+  box-sizing: border-box;
+}
+
+.price12-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+/* Card colors */
+
+.price12-card.starter,
+.price12-card.premium {
+  --plan-color: #46add7;
+}
+
+.price12-card.ultimate {
+  --plan-color: #500d65;
+}
+
+/* Main card */
+
+.price12-card {
+  position: relative;
+  background: #ffffff;
+  border: 3px solid var(--plan-color);
+  border-radius: 17px;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.price12-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 22px 45px #0002;
+}
+
+/* Illustration */
+
+.price12-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 13px 13px 0 0;
+  background: white;
+}
+
+.price12-image img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 266 / 232;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.price12-card:hover .price12-image img {
+  transform: scale(1.035);
+}
+
+/* Card content */
+
+.price12-content {
+  padding: 22px 24px 55px;
+  text-align: center;
+}
+
+.price12-content h2 {
+  color: var(--plan-color);
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.price12-divider {
+  color: #bcbcbc;
+  font-size: 20px;
+  margin: 12px 0 18px;
+}
+
+.price12-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: fit-content;
+}
+
+.price12-content li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #444;
+}
+
+.price12-content li svg {
+  flex-shrink: 0;
+  color: var(--plan-color);
+}
+
+/* Pricing */
+
+.price12-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  margin-top: 32px;
+  color: var(--plan-color);
+}
+
+.price12-price > span {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.price12-price strong {
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.price12-price small {
+  color: #b5b5b5;
+  font-size: 21px;
+  font-weight: 400;
+}
+
+/* Signup button */
+
+.price12-signup {
+  position: absolute;
+  bottom: -27px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 65%;
+  min-height: 54px;
+  border: none;
+  border-radius: 40px;
+  background: var(--plan-color);
+  color: white;
+  font-size: 19px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    box-shadow 0.3s ease,
+    filter 0.3s ease;
+}
+
+.price12-signup:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 8px 22px #0003;
+}
+
+/* Signup modal */
+
+.price12-modal {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  background: #0007;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+}
+
+.price12-modal-content {
+  position: relative;
+  width: min(100%, 400px);
+  background: white;
+  padding: 40px 30px;
+  border-radius: 25px;
+  text-align: center;
+  animation: price12Enter 0.4s ease both;
+}
+
+.price12-modal-content h2 {
+  color: #500d65;
+  margin: 0 0 10px;
+}
+
+.price12-modal-content input {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  margin: 15px 0;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font: inherit;
+}
+
+.price12-modal-content input:focus {
+  border-color: #46add7;
+}
+
+.price12-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.price12-confirm {
+  width: 100%;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  background: #500d65;
+  color: white;
+  cursor: pointer;
+}
+
+.price12-modal-content small {
+  display: block;
+  margin-top: 15px;
+  color: #27844d;
+}
+
+@keyframes price12Enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 950px) {
+  .price12-grid {
+    gap: 20px;
+  }
+
+  .price12-content {
+    padding: 20px 15px 50px;
+  }
+
+  .price12-content li {
+    font-size: 12px;
+    gap: 8px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .price12-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    gap: 65px;
+  }
+
+  .price12-section {
+    padding: 35px 20px 65px;
+  }
+
+  .price12-content li {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .price12-section * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

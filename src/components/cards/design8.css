@@ -1,0 +1,158 @@
+.cd8-section {
+  padding: 65px 6%;
+  background: linear-gradient(
+    135deg,
+    #f7fafa,
+    #d4e1e4,
+    #afc5ca
+  );
+
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.cd8-section * {
+  box-sizing: border-box;
+}
+
+.cd8-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 65px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.cd8-item {
+  display: flex;
+  flex-direction: column;
+  transition: transform .3s;
+}
+
+.cd8-item:hover {
+  transform: translateY(-7px);
+}
+
+.cd8-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.cd8-number {
+  position: relative;
+  min-height: 160px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 25px;
+  background: #929f37;
+  color: #ffffff;
+
+  box-shadow: 12px 15px 15px #00000025;
+}
+
+.cd8-number::after {
+  content: "";
+  position: absolute;
+  bottom: -15px;
+  left: calc(50% - 12px);
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 17px solid #929f37;
+}
+
+.cd8-number strong {
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.cd8-number span {
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cd8-icon {
+  position: relative;
+  min-height: 160px;
+  display: grid;
+  place-items: center;
+
+  background: white;
+  border-radius: 25px 25px 0 0;
+  color: #a3af38;
+
+  box-shadow: 12px 15px 15px #00000018;
+}
+
+.cd8-description {
+  position: relative;
+  z-index: 2;
+  background: white;
+  border-radius: 25px;
+  padding: 25px;
+  margin-top: 20px;
+  min-height: 165px;
+  box-shadow: 12px 15px 15px #00000025;
+}
+
+.cd8-description h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #929f37;
+  font-size: 17px;
+  margin: 0 0 15px;
+}
+
+.cd8-description p {
+  font-size: 12px;
+  line-height: 1.65;
+  margin: 0 0 0 32px;
+}
+
+.cd8-flip .cd8-number {
+  order: 2;
+}
+
+.cd8-reverse {
+  flex-direction: column-reverse;
+}
+
+.cd8-reverse .cd8-description {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.cd8-reverse .cd8-icon {
+  border-radius: 0 0 25px 25px;
+}
+
+.cd8-reverse .cd8-number::after {
+  top: -15px;
+  bottom: auto;
+  transform: rotate(180deg);
+}
+
+@media (max-width: 650px) {
+  .cd8-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    gap: 40px;
+  }
+
+  .cd8-number strong {
+    font-size: 55px;
+  }
+
+  .cd8-number,
+  .cd8-icon {
+    min-height: 135px;
+  }
+}

@@ -1,0 +1,291 @@
+
+.rg6-section,
+.rg6-section * {
+  box-sizing: border-box;
+}
+
+.rg6-section {
+  position: relative;
+  min-height: 950px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 65px 20px;
+  background: linear-gradient(
+    135deg,
+    #c4d6e6,
+    #a6bfd4
+  );
+  font-family: Arial, sans-serif;
+}
+
+.rg6-section::before,
+.rg6-section::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: #ffffff35;
+  z-index: -1;
+}
+
+.rg6-section::before {
+  width: 600px;
+  height: 700px;
+  right: -220px;
+  top: -280px;
+  transform: rotate(-35deg);
+}
+
+.rg6-section::after {
+  width: 500px;
+  height: 700px;
+  bottom: -180px;
+  left: -250px;
+  transform: rotate(-20deg);
+}
+
+.rg6-card {
+  width: min(100%, 490px);
+  overflow: hidden;
+  border-radius: 48px;
+  background: #eb8868;
+  box-shadow: 0 25px 70px #405c7720;
+}
+
+.rg6-header {
+  position: relative;
+  min-height: 245px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #f29473,
+    #e77c5b
+  );
+}
+
+.rg6-header h2 {
+  position: relative;
+  z-index: 2;
+  font-size: 43px;
+  font-weight: 800;
+  line-height: 1.12;
+  text-align: center;
+  color: white;
+  margin: -20px 0 0;
+}
+
+.rg6-shape {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.rg6-shape-one {
+  width: 230px;
+  height: 270px;
+  top: 70px;
+  left: -135px;
+  background: #dbc66f;
+}
+
+.rg6-shape-two {
+  width: 300px;
+  height: 300px;
+  bottom: -180px;
+  right: -150px;
+  background: #69bd9b;
+}
+
+.rg6-form {
+  position: relative;
+  margin-top: -28px;
+  padding: 55px 30px 40px;
+  border-radius: 48px;
+  background: white;
+  color: #111;
+  text-align: center;
+}
+
+.rg6-google {
+  width: 100%;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: white;
+  border: 1.5px solid #ddd;
+  border-radius: 40px;
+  color: #222;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.rg6-google-icon {
+  font-size: 29px;
+  font-weight: 900;
+  background: conic-gradient(
+    #4285f4 0deg 100deg,
+    #34a853 100deg 180deg,
+    #fbbc05 180deg 250deg,
+    #ea4335 250deg 360deg
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.rg6-divider {
+  margin: 25px 0;
+  color: #777;
+  font-size: 18px;
+}
+
+.rg6-name-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.rg6-form input {
+  min-width: 0;
+  width: 100%;
+  height: 60px;
+  border: 0;
+  outline: none;
+  background: #f2f2f2;
+  padding: 0 25px;
+  color: #222;
+  font-size: 16px;
+}
+
+.rg6-form input::placeholder {
+  color: #999;
+}
+
+.rg6-name-row input:first-child {
+  border-radius: 35px 0 0 35px;
+}
+
+.rg6-name-row input:last-child {
+  border-radius: 0 35px 35px 0;
+}
+
+.rg6-email {
+  border-radius: 35px;
+  margin-bottom: 12px;
+}
+
+.rg6-password {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rg6-password input {
+  border-radius: 35px 0 0 35px;
+}
+
+.rg6-password button {
+  flex: 0 0 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 0 35px 35px 0;
+  background: #f2f2f2;
+  color: #777;
+  cursor: pointer;
+}
+
+.rg6-form input:focus {
+  box-shadow: inset 0 0 0 2px #a8bfd2;
+}
+
+.rg6-submit {
+  width: 100%;
+  min-height: 65px;
+  margin-top: 30px;
+  border: 0;
+  border-radius: 40px;
+  background: #080808;
+  color: white;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .3s, transform .3s;
+}
+
+.rg6-submit:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+
+.rg6-policy {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 30px 0;
+}
+
+.rg6-policy button,
+.rg6-login button {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: #222;
+  text-decoration: underline;
+  font: inherit;
+  cursor: pointer;
+}
+
+.rg6-login {
+  font-size: 16px;
+  color: #111;
+  margin: 25px 0 5px;
+}
+
+.rg6-message {
+  font-size: 13px;
+  color: #555;
+}
+
+@media (max-width: 480px) {
+  .rg6-section {
+    min-height: auto;
+    padding: 35px 15px;
+  }
+
+  .rg6-card {
+    border-radius: 35px;
+  }
+
+  .rg6-header {
+    min-height: 210px;
+  }
+
+  .rg6-header h2 {
+    font-size: 35px;
+  }
+
+  .rg6-form {
+    border-radius: 35px;
+    padding: 40px 20px 30px;
+  }
+
+  .rg6-form input {
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  .rg6-google {
+    font-size: 16px;
+  }
+
+  .rg6-policy {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,132 @@
+.inf11-section {
+  padding: 55px 6% 70px;
+  background: #ebebeb;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.inf11-section * {
+  box-sizing: border-box;
+}
+
+.inf11-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.inf11-heading h2 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #3281d8;
+}
+
+.inf11-heading span {
+  display: block;
+  font-size: 20px;
+  font-weight: 300;
+  color: #666;
+}
+
+.inf11-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 60px;
+}
+
+.inf11-card {
+  position: relative;
+  isolation: isolate;
+  transition: transform .35s ease;
+}
+
+.inf11-accent {
+  position: absolute;
+  z-index: -1;
+  top: -12px;
+  bottom: -12px;
+  left: 22%;
+  right: 22%;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #438de4, #1768c5);
+  box-shadow: 0 3px 10px #277ed64d;
+  transition: left .35s, right .35s;
+}
+
+.inf11-content {
+  min-height: 265px;
+  height: 100%;
+  padding: 35px 24px;
+  background: #eeeeee;
+  border: 1px solid #d1d1d1;
+  border-radius: 17px;
+  box-shadow:
+    0 3px 8px #0003,
+    inset 0 1px 3px #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.inf11-icon {
+  color: #3281d8;
+  margin-bottom: 14px;
+  transition: transform .35s ease;
+}
+
+.inf11-content h3 {
+  margin: 0 0 10px;
+  color: #3281d8;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.inf11-content p {
+  margin: 0;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.55;
+  max-width: 240px;
+}
+
+.inf11-card:hover {
+  transform: translateY(-9px);
+}
+
+.inf11-card:hover .inf11-accent {
+  left: 15%;
+  right: 15%;
+}
+
+.inf11-card:hover .inf11-icon {
+  transform: scale(1.15);
+}
+
+@media (max-width: 900px) {
+  .inf11-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 45px;
+  }
+}
+
+@media (max-width: 550px) {
+  .inf11-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .inf11-heading h2 {
+    font-size: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inf11-section * {
+    transition: none !important;
+  }
+}

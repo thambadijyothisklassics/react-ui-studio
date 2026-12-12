@@ -1,0 +1,287 @@
+.hr4-stage {
+  background: #d7d7d7;
+  padding: 55px 5%;
+  font-family: Arial, sans-serif;
+  color: #111;
+}
+
+.hr4-stage * {
+  box-sizing: border-box;
+}
+
+.hr4-panel {
+  position: relative;
+  isolation: isolate;
+  max-width: 1300px;
+  margin: auto;
+  border-radius: 40px;
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #f4f4f4 50%,
+    #e3e3e3
+  );
+  overflow: hidden;
+}
+
+.hr4-panel::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  right: 10%;
+  top: 15%;
+  border-radius: 100px;
+  background: #ffffff66;
+  transform: rotate(45deg);
+  z-index: -1;
+}
+
+.hr4-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 9%;
+}
+
+.hr4-logo {
+  font-size: 35px;
+}
+
+.hr4-nav nav,
+.hr4-auth {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.hr4-stage button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+.hr4-nav button {
+  background: transparent;
+  color: #111;
+  font-size: 12px;
+}
+
+.hr4-nav .hr4-black-button {
+  background: #000;
+  color: #fff;
+  padding: 14px 35px;
+  border-radius: 40px;
+}
+
+.hr4-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 35px 8% 55px;
+  min-height: 550px;
+}
+
+.hr4-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.hr4-copy h2 {
+  font-size: clamp(34px, 4.4vw, 62px);
+  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: -2px;
+  margin: 0 0 25px;
+}
+
+.hr4-copy h2 span {
+  text-decoration: underline;
+  text-decoration-color: #d6f78b;
+  text-decoration-thickness: 6px;
+}
+
+.hr4-copy p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 350px;
+}
+
+.hr4-cta {
+  background: #000;
+  color: white;
+  padding: 18px 35px;
+  border-radius: 40px;
+  font-size: 13px;
+  min-width: 230px;
+  margin-top: 12px;
+}
+
+.hr4-cta:hover {
+  background: #333;
+}
+
+.hr4-partners {
+  border-top: 1px solid #999;
+  margin-top: 65px;
+  padding-top: 18px;
+  max-width: 390px;
+}
+
+.hr4-partners p {
+  font-size: 12px;
+}
+
+.hr4-brands {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.hr4-visual {
+  position: relative;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hr4-visual img {
+  width: 100%;
+  height: 480px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hr4-growth,
+.hr4-report {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px #00000008;
+}
+
+.hr4-growth {
+  left: -12%;
+  top: 50%;
+}
+
+.hr4-growth strong {
+  border: 5px solid #d9f98b;
+  border-radius: 50%;
+  padding: 14px 8px;
+}
+
+.hr4-growth span {
+  font-size: 10px;
+}
+
+.hr4-income {
+  position: absolute;
+  top: 3%;
+  right: 2%;
+  padding: 10px 16px;
+  border-radius: 30px;
+  background: #ddfa8b;
+  font-size: 15px;
+}
+
+.hr4-report {
+  right: -10%;
+  top: 30%;
+}
+
+.hr4-report small,
+.hr4-report strong {
+  display: block;
+  font-size: 10px;
+  margin: 5px;
+}
+
+.hr4-call {
+  position: absolute;
+  bottom: -15px;
+  left: 5%;
+  background: white;
+  border: 5px double #ddd;
+  border-radius: 50%;
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  animation: hr4-pulse 2s infinite;
+}
+
+.hr4-call span {
+  position: absolute;
+  right: -40px;
+  top: -10px;
+  background: #ddfa8b;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-size: 12px;
+}
+
+@keyframes hr4-pulse {
+  50% {
+    box-shadow: 0 0 0 12px #ffffff88;
+  }
+}
+
+@media (max-width: 768px) {
+  .hr4-stage {
+    padding: 20px 12px;
+  }
+
+  .hr4-panel {
+    border-radius: 24px;
+  }
+
+  .hr4-nav {
+    padding: 20px;
+  }
+
+  .hr4-nav nav {
+    display: none;
+  }
+
+  .hr4-body {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .hr4-visual {
+    min-height: 350px;
+  }
+
+  .hr4-visual img {
+    height: 350px;
+  }
+
+  .hr4-growth {
+    left: 0;
+  }
+
+  .hr4-report {
+    right: 0;
+  }
+
+  .hr4-partners {
+    margin-top: 35px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hr4-call {
+    animation: none;
+  }
+}

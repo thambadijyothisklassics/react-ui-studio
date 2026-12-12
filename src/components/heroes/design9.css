@@ -1,0 +1,274 @@
+.sm9-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 65px 6%;
+  background: linear-gradient(120deg, #412061, #7738ad);
+  font-family: Arial, sans-serif;
+  color: #292929;
+}
+
+.sm9-section * {
+  box-sizing: border-box;
+}
+
+.sm9-decoration {
+  position: absolute;
+  z-index: -1;
+  width: 650px;
+  height: 650px;
+  border: 90px solid #ffffff09;
+  border-radius: 50%;
+  animation: sm9Move 9s ease-in-out infinite;
+}
+
+.sm9-decoration.one {
+  top: -400px;
+  left: -200px;
+}
+
+.sm9-decoration.two {
+  bottom: -400px;
+  right: -200px;
+}
+
+.sm9-panel {
+  position: relative;
+  max-width: 1300px;
+  margin: auto;
+  padding: 30px 5% 50px;
+  background: white;
+  border: 14px solid #f0edf1;
+  border-radius: 32px;
+  box-shadow: 0 25px 60px #200a4035;
+}
+
+.sm9-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sm9-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.sm9-logo span {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  background: #48236b;
+  color: white;
+  border-radius: 50%;
+}
+
+.sm9-navbar nav {
+  display: flex;
+  gap: 25px;
+}
+
+.sm9-navbar nav button {
+  border: none;
+  background: transparent;
+  color: #777;
+  cursor: pointer;
+}
+
+.sm9-navbar nav button:first-child {
+  color: #48236b;
+  font-weight: bold;
+}
+
+.sm9-outline {
+  padding: 12px 22px;
+  border: 1px solid #8c7999;
+  border-radius: 40px;
+  background: white;
+  color: #48236b;
+  cursor: pointer;
+}
+
+.sm9-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+  padding-top: 45px;
+}
+
+.sm9-content h2 {
+  font-size: clamp(36px, 4.6vw, 65px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin: 0 0 25px;
+  font-weight: 800;
+}
+
+.sm9-rocket {
+  width: 42px;
+  height: 42px;
+  color: #f89d37;
+  margin-right: 10px;
+  animation: sm9Move 3s ease-in-out infinite;
+}
+
+.sm9-content p {
+  font-size: 15px;
+  color: #777;
+  line-height: 1.9;
+  max-width: 440px;
+}
+
+.sm9-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 35px 0 55px;
+}
+
+.sm9-primary {
+  background: #48236b;
+  border: none;
+  border-radius: 40px;
+  padding: 16px 35px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 12px 25px #48236b25;
+  transition: transform .3s;
+}
+
+.sm9-primary:hover {
+  transform: translateY(-4px);
+}
+
+.sm9-video {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #48236b;
+  cursor: pointer;
+}
+
+.sm9-brands {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  gap: 25px;
+  font-size: 21px;
+}
+
+.sm9-brands .google {
+  background: linear-gradient(
+    90deg, #4285f4, #ea4335, #fbbc05, #34a853
+  );
+  background-clip: text;
+  color: transparent;
+}
+
+.sm9-brands .medium {
+  font-family: Georgia, serif;
+}
+
+.sm9-brands .linkedin span {
+  color: #0077b5;
+}
+
+.sm9-brands .meta {
+  color: #087bf4;
+}
+
+.sm9-brands .adobe {
+  color: #f42a21;
+}
+
+.sm9-brands .slack {
+  color: #48236b;
+}
+
+.sm9-visual img {
+  display: block;
+  width: 100%;
+  border-radius: 25px;
+  animation: sm9Float 5s ease-in-out infinite;
+}
+
+.sm9-modal {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  background: #0006;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+}
+
+.sm9-modal > div {
+  position: relative;
+  background: white;
+  padding: 45px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.sm9-modal button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+@keyframes sm9Float {
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes sm9Move {
+  50% { transform: translateY(-15px) rotate(8deg); }
+}
+
+@media (max-width: 850px) {
+  .sm9-navbar nav {
+    display: none;
+  }
+
+  .sm9-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .sm9-section {
+    padding: 25px 15px;
+  }
+}
+
+@media (max-width: 450px) {
+  .sm9-panel {
+    border-width: 6px;
+    padding: 20px;
+  }
+
+  .sm9-brands {
+    font-size: 15px;
+    gap: 15px;
+  }
+
+  .sm9-outline {
+    font-size: 11px;
+    padding: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sm9-section * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

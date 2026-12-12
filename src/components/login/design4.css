@@ -1,0 +1,210 @@
+.sl4-section {
+  min-height: 600px;
+  padding: 60px 20px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(120deg, #e2e5ec, #b7c3db);
+  font-family: Arial, sans-serif;
+  color: #151515;
+}
+
+.sl4-section * {
+  box-sizing: border-box;
+}
+
+.sl4-panel {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  min-height: 470px;
+  background: white;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px #0003;
+}
+
+.sl4-form {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 35px;
+  transition: opacity .5s ease;
+}
+
+.sl4-form h2 {
+  font-size: clamp(20px, 3vw, 32px);
+  margin: 0;
+  text-align: center;
+}
+
+.sl4-form small {
+  font-size: 11px;
+  text-align: center;
+  color: #666;
+}
+
+.sl4-form input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: #eeeeee;
+  padding: 14px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 13px;
+}
+
+.sl4-form input:focus {
+  outline: 2px solid #6550c0;
+}
+
+.sl4-social {
+  display: flex;
+  gap: 8px;
+}
+
+.sl4-social span {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sl4-submit {
+  border: none;
+  background: #48219c;
+  color: white;
+  border-radius: 8px;
+  padding: 13px 40px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sl4-forgot {
+  border: none;
+  background: transparent;
+  color: #666;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.sl4-signin {
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sl4-signup {
+  right: 0;
+}
+
+.sl4-overlay {
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  text-align: center;
+  background: linear-gradient(120deg, #5268bc, #4b32a7);
+  color: white;
+  border-radius: 0 140px 140px 0;
+  transition: transform .7s ease, border-radius .7s ease;
+}
+
+.sl4-overlay h2 {
+  font-size: clamp(23px, 3vw, 35px);
+}
+
+.sl4-overlay p {
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 280px;
+}
+
+.sl4-overlay button {
+  margin-top: 20px;
+  border: 1px solid #ffffffb0;
+  background: transparent;
+  color: white;
+  border-radius: 8px;
+  padding: 13px 40px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.sl4-panel.active .sl4-overlay {
+  transform: translateX(100%);
+  border-radius: 140px 0 0 140px;
+}
+
+.sl4-panel.active .sl4-signin {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.sl4-panel.active .sl4-signup {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sl4-form p {
+  font-size: 12px;
+  color: #48219c;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .sl4-panel {
+    min-height: 660px;
+  }
+
+  .sl4-form {
+    width: 100%;
+    height: 65%;
+    top: 35%;
+    padding: 25px;
+  }
+
+  .sl4-overlay {
+    width: 100%;
+    height: 35%;
+    border-radius: 0 0 65px 65px;
+    padding: 15px;
+  }
+
+  .sl4-panel.active .sl4-overlay {
+    transform: none;
+    border-radius: 0 0 65px 65px;
+  }
+
+  .sl4-overlay h2 {
+    margin: 5px;
+  }
+
+  .sl4-overlay button {
+    margin-top: 5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sl4-section * {
+    transition: none !important;
+  }
+}

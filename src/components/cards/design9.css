@@ -1,0 +1,202 @@
+.cd9-section {
+  background: #ffffff;
+  padding: 75px 6% 100px;
+  color: #170d22;
+  font-family: Arial, sans-serif;
+}
+
+.cd9-section * {
+  box-sizing: border-box;
+}
+
+.cd9-heading {
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.cd9-heading > span {
+  display: block;
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.cd9-heading h2 {
+  font-size: clamp(35px, 5vw, 60px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1;
+  margin: 0;
+}
+
+.cd9-line {
+  width: 155px;
+  height: 5px;
+  margin: 20px auto 0;
+  background: linear-gradient(
+    90deg,
+    #ce37a2,
+    #9144c2,
+    #13bdce,
+    #10a4d2
+  );
+}
+
+.cd9-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 85px 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.cd9-card {
+  position: relative;
+  min-height: 290px;
+  display: flex;
+  align-items: center;
+
+  border: 4px solid currentColor;
+  border-radius: 65px 0 85px 65px;
+  padding: 45px 35% 45px 40px;
+
+  transition: transform .35s, box-shadow .35s;
+}
+
+.cd9-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px #0000000b;
+}
+
+.cd9-number {
+  position: absolute;
+  top: -20px;
+  right: -5px;
+
+  min-width: 52%;
+  height: 105px;
+
+  background: white;
+  text-align: right;
+  padding-right: 30px;
+
+  font-size: 105px;
+  font-weight: 700;
+  line-height: 1;
+
+  -webkit-text-stroke: 3px currentColor;
+  -webkit-text-fill-color: white;
+}
+
+.cd9-number::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 90px;
+  top: 16px;
+  border-top: 4px dotted #999;
+}
+
+.cd9-content h3 {
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0 0 25px;
+}
+
+.cd9-content p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.cd9-content strong {
+  color: inherit;
+}
+
+.cd9-icon {
+  position: absolute;
+  width: 33%;
+  aspect-ratio: 1;
+
+  right: -4px;
+  bottom: -4px;
+
+  display: grid;
+  place-items: center;
+
+  border: 4px solid currentColor;
+  border-left-color: transparent;
+  border-radius: 50%;
+  background: white;
+}
+
+.cd9-card-reverse {
+  border-radius: 85px 65px 65px 0;
+  padding: 45px 40px 45px 35%;
+  text-align: right;
+}
+
+.cd9-card-reverse .cd9-icon {
+  left: -4px;
+  right: auto;
+  top: -4px;
+  bottom: auto;
+
+  border-left-color: currentColor;
+  border-right-color: transparent;
+}
+
+.cd9-card-reverse .cd9-number {
+  top: auto;
+  bottom: -20px;
+  right: auto;
+  left: -5px;
+
+  text-align: left;
+  padding: 0 0 0 30px;
+}
+
+.cd9-card-reverse .cd9-number::before {
+  left: 90px;
+  right: 10px;
+  top: auto;
+  bottom: 16px;
+}
+
+@media (max-width: 850px) {
+  .cd9-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    gap: 75px;
+  }
+}
+
+@media (max-width: 450px) {
+  .cd9-card {
+    min-height: 250px;
+    padding-left: 22px;
+  }
+
+  .cd9-card-reverse {
+    padding-left: 35%;
+    padding-right: 22px;
+  }
+
+  .cd9-content h3 {
+    font-size: 20px;
+  }
+
+  .cd9-content p {
+    font-size: 12px;
+  }
+
+  .cd9-number {
+    font-size: 80px;
+    height: 80px;
+  }
+
+  .cd9-icon svg {
+    width: 38px;
+  }
+}

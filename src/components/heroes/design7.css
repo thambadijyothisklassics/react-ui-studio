@@ -1,0 +1,375 @@
+.hr7-section {
+  position: relative;
+  background: #f8f8f8;
+  font-family: Arial, sans-serif;
+  padding-bottom: 35px;
+}
+
+.hr7-section * {
+  box-sizing: border-box;
+}
+
+.hr7-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 680px;
+  background: #062333;
+  color: white;
+  padding: 25px 4% 100px;
+}
+
+.hr7-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      #041d2cf5 0%,
+      #041d2cbb 38%,
+      #041d2c10 75%
+    ),
+    url("/images/heroes/realestate.png");
+
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: cover, 65% 100%;
+}
+
+.hr7-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.hr7-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hr7-logo svg {
+  color: #8cba50;
+}
+
+.hr7-logo strong {
+  display: block;
+  font-size: 21px;
+}
+
+.hr7-logo small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 3px;
+}
+
+.hr7-navbar nav,
+.hr7-auth {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.hr7-navbar button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.hr7-navbar .hr7-signin {
+  padding: 12px 24px;
+  border: 1px solid #ffffff80;
+  border-radius: 30px;
+}
+
+.hr7-content {
+  position: relative;
+  max-width: 720px;
+  margin-top: 65px;
+}
+
+.hr7-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #91bf55;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.hr7-eyebrow span {
+  width: 40px;
+  height: 2px;
+  background: #91bf55;
+}
+
+.hr7-content h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 5.8vw, 80px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin: 20px 0;
+  color: white;
+}
+
+.hr7-content h2 em {
+  color: #86b747;
+  font-style: normal;
+}
+
+.hr7-content > p {
+  max-width: 510px;
+  color: #e1e8eb;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.hr7-search-panel {
+  margin-top: 30px;
+}
+
+.hr7-tabs {
+  display: flex;
+  width: fit-content;
+  min-width: 340px;
+  background: white;
+  border-radius: 15px 15px 0 0;
+  padding: 8px 15px 0;
+}
+
+.hr7-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: white;
+  color: #555;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.hr7-tabs button.active {
+  color: #78a73c;
+  border-bottom-color: #78a73c;
+}
+
+.hr7-search-form {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr auto;
+  align-items: stretch;
+  gap: 10px;
+
+  padding: 18px;
+  background: white;
+  border-radius: 0 15px 15px 15px;
+  color: #222;
+}
+
+.hr7-field {
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #e8e8e8;
+  border-radius: 9px;
+  background: #fafafa;
+}
+
+.hr7-field label {
+  display: block;
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 7px;
+}
+
+.hr7-field > div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hr7-field input,
+.hr7-field select {
+  min-width: 0;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #333;
+  font-size: 12px;
+}
+
+.hr7-search-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  background: #7cae3d;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  padding: 15px 22px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.hr7-search-button:hover {
+  background: #67932e;
+}
+
+.hr7-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.hr7-benefits > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hr7-benefit-icon {
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #80ad3d45;
+  color: #b5d780;
+}
+
+.hr7-benefits strong {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.hr7-benefits small {
+  display: block;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #d6e0e5;
+}
+
+.hr7-stats {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  width: 92%;
+  max-width: 1400px;
+  margin: -55px auto 0;
+  padding: 28px 20px;
+
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 10px 30px #0000000c;
+}
+
+.hr7-stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border-right: 1px solid #e5e5e5;
+}
+
+.hr7-stat:last-child {
+  border: none;
+}
+
+.hr7-stat svg {
+  color: #81ad45;
+}
+
+.hr7-stat strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: #161616;
+}
+
+.hr7-stat span {
+  display: block;
+  font-size: 12px;
+  margin-top: 5px;
+  color: #555;
+}
+
+.hr7-message {
+  color: #c9e9a5 !important;
+}
+
+@media (max-width: 1000px) {
+  .hr7-navbar nav {
+    display: none;
+  }
+
+  .hr7-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .hr7-stat {
+    border: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .hr7-hero {
+    padding: 20px 20px 90px;
+  }
+
+  .hr7-background {
+    background-size: cover;
+    opacity: .7;
+  }
+
+  .hr7-auth button:first-child {
+    display: none;
+  }
+
+  .hr7-content {
+    margin-top: 45px;
+  }
+
+  .hr7-tabs {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hr7-search-form {
+    grid-template-columns: 1fr;
+  }
+
+  .hr7-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .hr7-stat {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hr7-stat strong {
+    font-size: 25px;
+  }
+}

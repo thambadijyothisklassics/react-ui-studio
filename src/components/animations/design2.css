@@ -1,0 +1,617 @@
+.store2-section {
+  min-height: 750px;
+  padding: 90px 5% 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #eeeeee, #d3d5d4);
+  font-family: Arial, sans-serif;
+  color: #262626;
+}
+
+.store2-section * {
+  box-sizing: border-box;
+}
+
+.store2-panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: 1150px;
+  min-height: 590px;
+  border-radius: 55px;
+  background: linear-gradient(145deg, #ffffff, #eeeeee);
+  box-shadow: 0 45px 65px #00000025;
+  isolation: isolate;
+}
+
+/* LEFT SIDE */
+
+.store2-left {
+  position: relative;
+  min-height: 590px;
+}
+
+.store2-green {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 90%;
+  height: 78%;
+  background: linear-gradient(135deg, #d5f8c9, #a4d89b);
+  border-radius: 55px 30% 48% 10%;
+  animation: store2Morph 8s ease-in-out infinite;
+}
+
+.store2-title {
+  position: absolute;
+  top: 120px;
+  left: 15%;
+  margin: 0;
+  color: white;
+  font-size: clamp(50px, 7vw, 85px);
+  font-weight: 800;
+  line-height: .95;
+  letter-spacing: -3px;
+  animation: store2Enter 1s ease both;
+}
+
+/* ANIMATED PLANT */
+
+.store2-plant {
+  position: absolute;
+  top: -70px;
+  left: 8%;
+  width: 110px;
+  height: 240px;
+  z-index: 5;
+  transform-origin: bottom center;
+  animation: store2Sway 5s ease-in-out infinite;
+}
+
+.store2-plant i {
+  position: absolute;
+  bottom: 130px;
+  width: 25px;
+  height: 145px;
+  background: linear-gradient(90deg, #344c25, #91a55c);
+  border-radius: 100% 0 100% 0;
+  transform-origin: bottom;
+}
+
+.store2-plant i:nth-child(1) {
+  left: 25px;
+  transform: rotate(-12deg);
+}
+
+.store2-plant i:nth-child(2) {
+  left: 45px;
+  height: 165px;
+}
+
+.store2-plant i:nth-child(3) {
+  left: 65px;
+  transform: rotate(15deg);
+}
+
+.store2-pot {
+  position: absolute;
+  top: 100px;
+  left: 10px;
+  width: 90px;
+  height: 85px;
+  border-radius: 5px 5px 18px 18px;
+  background: linear-gradient(
+    90deg,
+    #bcb9a9,
+    #f5f2e8,
+    #c9c5b5
+  );
+  box-shadow: 10px 10px 15px #00000015;
+}
+
+.store2-stand {
+  position: absolute;
+  top: 182px;
+  left: 23px;
+  width: 65px;
+  height: 55px;
+  border-top: 7px solid #946744;
+  border-left: 7px solid #946744;
+  border-right: 7px solid #946744;
+}
+
+/* FLOATING BALLS */
+
+.store2-ball {
+  position: absolute;
+  z-index: 3;
+  border-radius: 50%;
+  animation: store2Float 5s ease-in-out infinite;
+  filter: blur(2px);
+}
+
+.store2-ball.yellow {
+  width: 95px;
+  height: 95px;
+  top: 44%;
+  left: -20px;
+  background: radial-gradient(
+    circle at 25% 25%,
+    #fff9b6,
+    #eebd45 45%,
+    #b77c22
+  );
+}
+
+.store2-ball.pink {
+  width: 80px;
+  height: 80px;
+  top: 43%;
+  right: 15%;
+  background: radial-gradient(
+    circle at 25% 25%,
+    #fff2f8,
+    #e6a7d4 55%,
+    #a979a5
+  );
+  animation-delay: -2s;
+}
+
+.store2-piece {
+  position: absolute;
+  top: 48%;
+  left: 17%;
+  width: 70px;
+  height: 35px;
+  border-radius: 50px;
+  background: linear-gradient(#ffffff, #dedfdb);
+  animation: store2Spin 6s ease-in-out infinite;
+}
+
+/* 3D STYLE FLOATING CHAIR */
+
+.store2-chair {
+  position: absolute;
+  z-index: 4;
+  width: 250px;
+  height: 235px;
+  left: 15%;
+  bottom: 85px;
+  animation: store2Chair 5s ease-in-out infinite;
+}
+
+.store2-chair-back {
+  position: absolute;
+  top: 0;
+  left: 35px;
+  width: 190px;
+  height: 145px;
+  border-radius: 90px 90px 40px 40px;
+  background: linear-gradient(
+    145deg,
+    #fff1d9,
+    #efb99e 40%,
+    #c47f62
+  );
+  box-shadow: inset -15px -15px 25px #a05e4930;
+}
+
+.store2-chair-seat {
+  position: absolute;
+  left: 30px;
+  bottom: 0;
+  width: 195px;
+  height: 125px;
+  border-radius: 45px 50px 65px 40px;
+  background: linear-gradient(
+    135deg,
+    #ffd54a,
+    #e7a51b 55%,
+    #9e6d0b
+  );
+  box-shadow: 15px 20px 30px #69501b35;
+}
+
+.store2-arm {
+  position: absolute;
+  top: 65px;
+  width: 65px;
+  height: 130px;
+  border-radius: 60px;
+  background: linear-gradient(
+    120deg,
+    #ffe5d2,
+    #eeb69d,
+    #c48d72
+  );
+}
+
+.store2-arm.left {
+  left: 8px;
+  transform: rotate(40deg);
+}
+
+.store2-arm.right {
+  right: 0;
+  transform: rotate(25deg);
+}
+
+/* BUTTONS */
+
+.store2-section button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  color: #555;
+  transition: transform .25s, background .25s;
+}
+
+.store2-section button:hover {
+  transform: translateY(-3px);
+}
+
+.store2-navigation {
+  position: absolute;
+  bottom: 30px;
+  left: 10%;
+  display: flex;
+  gap: 25px;
+  z-index: 5;
+}
+
+.store2-navigation button {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border-radius: 15px;
+}
+
+.store2-navigation button.active {
+  background: #e6e3df;
+  color: #222;
+}
+
+/* RIGHT SIDE */
+
+.store2-right {
+  position: relative;
+  min-width: 0;
+  padding: 110px 30px 120px 15px;
+}
+
+.store2-smile {
+  position: absolute;
+  top: 35px;
+  right: 45px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #ffcb60;
+  border-radius: 50%;
+  animation: store2Sway 3s ease-in-out infinite;
+}
+
+.store2-right h2 {
+  margin: 0 0 40px;
+  font-size: clamp(30px, 3.5vw, 46px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.store2-heading {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 15px 15px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #777;
+}
+
+.store2-products {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.store2-product {
+  display: grid;
+  grid-template-columns: .8fr 45px 1.4fr auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 75px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f3f3f3;
+  animation: store2Slide .8s ease both;
+  transition: background .3s;
+}
+
+.store2-product:hover {
+  background: #e7f0e3;
+}
+
+.store2-product > small {
+  font-size: 10px;
+  color: #777;
+}
+
+.store2-product > span {
+  font-size: 14px;
+}
+
+.store2-product > svg {
+  filter: drop-shadow(3px 5px 3px #00000020);
+}
+
+.store2-quantity {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.store2-quantity button {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  background: transparent;
+  border-radius: 50%;
+}
+
+.store2-quantity button:hover {
+  background: #cce7c4;
+}
+
+.store2-grid {
+  position: absolute;
+  right: 35px;
+  bottom: 35px;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: #e0e3e2;
+  border-radius: 20px;
+}
+
+/* FLOATING TOOLBAR */
+
+.store2-toolbar {
+  position: absolute;
+  z-index: 10;
+  left: 57%;
+  bottom: 55px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px 8px 18px;
+  background: #ffffffed;
+  backdrop-filter: blur(20px);
+  border-radius: 50px;
+  box-shadow: 0 15px 30px #00000012;
+  animation: store2Toolbar 5s ease-in-out infinite;
+}
+
+.store2-toolbar button {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border-radius: 15px;
+}
+
+.store2-toolbar button:nth-child(2) {
+  color: #aa81cf;
+}
+
+.store2-toolbar .store2-next {
+  width: 55px;
+  height: 55px;
+  background: #303435;
+  color: white;
+  border-radius: 20px;
+}
+
+.store2-message {
+  position: absolute;
+  z-index: 20;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 16px;
+  background: #303435;
+  color: white;
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+.store2-message button {
+  background: transparent;
+  color: white;
+}
+
+/* ANIMATIONS */
+
+@keyframes store2Float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-25px);
+  }
+}
+
+@keyframes store2Chair {
+  0%, 100% {
+    transform: translateY(0) rotate(-12deg);
+  }
+
+  50% {
+    transform: translateY(-20px) rotate(-7deg);
+  }
+}
+
+@keyframes store2Sway {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes store2Spin {
+  0%, 100% {
+    transform: translateY(0) rotate(-35deg);
+  }
+
+  50% {
+    transform: translateY(-20px) rotate(25deg);
+  }
+}
+
+@keyframes store2Morph {
+  0%, 100% {
+    border-radius: 55px 30% 48% 10%;
+  }
+
+  50% {
+    border-radius: 55px 45% 35% 20%;
+  }
+}
+
+@keyframes store2Enter {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes store2Slide {
+  from {
+    opacity: 0;
+    transform: translateX(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes store2Toolbar {
+  0%, 100% {
+    transform: translate(-50%, 0);
+  }
+
+  50% {
+    transform: translate(-50%, -10px);
+  }
+}
+
+/* PAUSE ANIMATION */
+
+.store2-section.paused * {
+  animation-play-state: paused !important;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 800px) {
+  .store2-section {
+    padding: 85px 20px 40px;
+  }
+
+  .store2-panel {
+    grid-template-columns: 1fr;
+    border-radius: 35px;
+  }
+
+  .store2-left {
+    min-height: 500px;
+  }
+
+  .store2-right {
+    padding: 45px 20px 160px;
+  }
+
+  .store2-toolbar {
+    left: 50%;
+    bottom: 45px;
+  }
+
+  .store2-grid {
+    bottom: 115px;
+    right: 20px;
+  }
+
+  .store2-title {
+    font-size: 65px;
+  }
+
+  .store2-chair {
+    left: 20%;
+  }
+}
+
+@media (max-width: 420px) {
+  .store2-product {
+    grid-template-columns: 38px 1fr auto;
+    gap: 8px;
+  }
+
+  .store2-product > small {
+    display: none;
+  }
+
+  .store2-product > span {
+    font-size: 12px;
+  }
+
+  .store2-chair {
+    left: 8%;
+    scale: .85;
+  }
+
+  .store2-toolbar {
+    gap: 3px;
+    padding: 6px;
+  }
+
+  .store2-toolbar button {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .store2-section * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .store2-toolbar {
+    transform: translateX(-50%);
+  }
+
+  .store2-chair {
+    transform: rotate(-12deg);
+  }
+}

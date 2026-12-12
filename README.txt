@@ -1,0 +1,1 @@
+Images cropped from supplied reference screenshots. Some are low resolution. Missing from references: web-design.png, framer.png (development.png), industrial-film.png. No substitute images included. capacitor.png and capacitor-film.png are aliases for compatibility. Extract into project root.

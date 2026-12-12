@@ -1,0 +1,285 @@
+.hr6-section {
+  padding: 30px 4%;
+  background: #c7e7eb;
+  font-family: Arial, sans-serif;
+  color: #142426;
+}
+
+.hr6-section * {
+  box-sizing: border-box;
+}
+
+.hr6-panel {
+  position: relative;
+  max-width: 1400px;
+  margin: auto;
+  padding: 20px;
+  overflow: hidden;
+
+  background: linear-gradient(
+    120deg,
+    #eaf7f9,
+    #b8dce1,
+    #8ebfc9
+  );
+
+  border: 10px solid #ffffff99;
+  border-radius: 45px;
+}
+
+.hr6-navbar {
+  position: relative;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding: 16px 25px;
+  background: #ffffffb5;
+  backdrop-filter: blur(20px);
+
+  border: 1px solid #ffffff;
+  border-radius: 60px;
+  box-shadow: 0 12px 25px #31565e12;
+}
+
+.hr6-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hr6-logo svg {
+  color: #62aeb3;
+}
+
+.hr6-logo strong {
+  font-size: 15px;
+  line-height: 1.1;
+}
+
+.hr6-navbar nav {
+  display: flex;
+  gap: 24px;
+}
+
+.hr6-navbar nav button {
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  color: #34474b;
+  cursor: pointer;
+}
+
+.hr6-navbar nav button:first-child {
+  color: #4a9ca5;
+}
+
+.hr6-button {
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(
+    135deg,
+    #73b9bf,
+    #429ba5
+  );
+
+  padding: 15px 25px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+
+  box-shadow: 0 8px 18px #408c9b30;
+  transition: transform .25s;
+}
+
+.hr6-button:hover {
+  transform: translateY(-3px);
+}
+
+.hr6-hero {
+  position: relative;
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+}
+
+.hr6-content {
+  position: relative;
+  z-index: 2;
+  padding: 35px;
+  width: 55%;
+}
+
+.hr6-content h2 {
+  font-size: clamp(38px, 5.5vw, 76px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+  color: #101719;
+}
+
+.hr6-content p {
+  font-size: clamp(17px, 2vw, 25px);
+  line-height: 1.5;
+  color: #34474b;
+}
+
+.hr6-visual {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 58%;
+}
+
+.hr6-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 22%
+  );
+}
+
+.hr6-booking {
+  position: relative;
+  z-index: 3;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  align-items: end;
+  gap: 18px;
+
+  padding: 25px;
+  margin: -35px 25px 15px;
+
+  background: #ffffff65;
+  backdrop-filter: blur(25px);
+  border: 2px solid #ffffff80;
+  border-radius: 25px;
+
+  box-shadow: 0 15px 35px #346e7d15;
+}
+
+.hr6-field {
+  min-width: 0;
+}
+
+.hr6-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hr6-field select,
+.hr6-field input {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid #e4edef;
+  border-radius: 10px;
+  background: white;
+  color: #34474b;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.hr6-field select:focus,
+.hr6-field input:focus {
+  outline: 2px solid #429ba5;
+}
+
+.hr6-date {
+  display: flex;
+  align-items: center;
+  padding-left: 12px;
+  background: white;
+  border-radius: 10px;
+}
+
+.hr6-date input {
+  border: none;
+}
+
+.hr6-message {
+  position: relative;
+  text-align: center;
+  font-size: 14px;
+  color: #145b62;
+}
+
+@media (max-width: 950px) {
+  .hr6-navbar nav {
+    display: none;
+  }
+
+  .hr6-booking {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hr6-section {
+    padding: 12px;
+  }
+
+  .hr6-panel {
+    padding: 10px;
+    border-width: 5px;
+    border-radius: 25px;
+  }
+
+  .hr6-navbar {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .hr6-logo strong {
+    font-size: 11px;
+  }
+
+  .hr6-button {
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .hr6-hero {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .hr6-content {
+    width: 100%;
+    padding: 35px 15px 10px;
+  }
+
+  .hr6-visual {
+    position: relative;
+    width: 100%;
+    height: 290px;
+  }
+
+  .hr6-visual img {
+    mask-image: none;
+    border-radius: 20px;
+  }
+
+  .hr6-booking {
+    grid-template-columns: 1fr;
+    margin: 15px 0;
+    padding: 18px;
+  }
+}

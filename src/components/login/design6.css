@@ -1,0 +1,231 @@
+
+.lg6-section,
+.lg6-section * {
+  box-sizing: border-box;
+}
+
+.lg6-section {
+  position: relative;
+  min-height: 650px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 80px 15px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #24bda3,
+    #20b67e 45%,
+    #219dc4
+  );
+}
+
+.lg6-wave {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+}
+
+.lg6-wave-one {
+  width: 650px;
+  height: 650px;
+  background: #229fc6;
+  right: -380px;
+  top: 120px;
+  opacity: .8;
+}
+
+.lg6-wave-two {
+  width: 850px;
+  height: 500px;
+  background: linear-gradient(90deg, #32c36e, transparent);
+  bottom: -300px;
+  left: -120px;
+}
+
+.lg6-container {
+  position: relative;
+  width: min(100%, 420px);
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lg6-glass {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,.23);
+  clip-path: polygon(
+    25% 0, 75% 0,
+    100% 50%, 75% 100%,
+    25% 100%, 0 50%
+  );
+  border-radius: 90px;
+}
+
+.lg6-container::after {
+  content: "";
+  position: absolute;
+  bottom: -45px;
+  width: 180px;
+  height: 15px;
+  background: #075e61;
+  filter: blur(15px);
+  opacity: .5;
+}
+
+.lg6-avatar {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 90px;
+  background: rgba(255,255,255,.45);
+  clip-path: polygon(
+    25% 0, 75% 0, 100% 50%,
+    75% 100%, 25% 100%, 0 50%
+  );
+  padding: 5px;
+}
+
+.lg6-avatar svg {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  fill: #116b58;
+  background: #36bba3;
+  clip-path: inherit;
+}
+
+.lg6-form {
+  position: relative;
+  z-index: 2;
+  width: 76%;
+  text-align: center;
+  padding: 35px 0;
+}
+
+.lg6-form h2 {
+  color: #fff;
+  font-size: 34px;
+  font-weight: 300;
+  margin: 15px 0 25px;
+}
+
+.lg6-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 17px;
+  margin-bottom: 12px;
+  background: rgba(255,255,255,.78);
+  clip-path: polygon(
+    5% 0, 95% 0, 100% 50%,
+    95% 100%, 5% 100%, 0 50%
+  );
+}
+
+.lg6-input > span {
+  color: #344747;
+  font-size: 20px;
+  padding-right: 10px;
+  border-right: 1px solid #a6cfc8;
+}
+
+.lg6-input input {
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #087b8d;
+}
+
+.lg6-input input::placeholder {
+  color: #54a99c;
+}
+
+.lg6-eye {
+  border: none;
+  background: transparent;
+  color: #259ab5;
+  cursor: pointer;
+  padding: 0;
+}
+
+.lg6-submit {
+  width: 72%;
+  height: 50px;
+  background: linear-gradient(135deg,#0788a5,#006b87);
+  color: white;
+  border: 0;
+  font-size: 17px;
+  cursor: pointer;
+  clip-path: polygon(
+    8% 0, 92% 0, 100% 50%,
+    92% 100%, 8% 100%, 0 50%
+  );
+  transition: background .3s;
+}
+
+.lg6-submit:hover {
+  background: #005f73;
+}
+
+.lg6-options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 12px;
+  font-size: 11px;
+  color: white;
+}
+
+.lg6-options label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.lg6-options button {
+  border: 0;
+  background: transparent;
+  color: white;
+  font-size: 11px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.lg6-options input {
+  accent-color: #087f92;
+}
+
+.lg6-message {
+  color: white;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .lg6-section {
+    min-height: 550px;
+  }
+
+  .lg6-container {
+    min-height: 350px;
+  }
+
+  .lg6-form {
+    width: 80%;
+  }
+
+  .lg6-options {
+    gap: 7px;
+    font-size: 10px;
+  }
+}

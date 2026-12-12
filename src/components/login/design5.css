@@ -1,0 +1,269 @@
+.cc5-section {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 65px;
+  padding: 65px 4%;
+  background: #f5dfa1;
+  font-family: Arial, sans-serif;
+  color: #111;
+}
+
+.cc5-section * {
+  box-sizing: border-box;
+}
+
+.cc5-phone {
+  position: relative;
+  overflow: hidden;
+  width: 280px;
+  min-height: 600px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.cc5-brand {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: cc5Enter .8s ease both;
+}
+
+.cc5-brand svg {
+  color: #8b602c;
+  margin-bottom: 10px;
+}
+
+.cc5-brand h2 {
+  font-size: 26px;
+  margin: 0 0 10px;
+  letter-spacing: -1px;
+}
+
+.cc5-brand span {
+  font-size: 14px;
+  letter-spacing: 5px;
+  color: #777;
+}
+
+.cc5-splash {
+  justify-content: center;
+  align-items: center;
+}
+
+.cc5-circle {
+  position: absolute;
+  background: #ffba00;
+  border-radius: 50%;
+}
+
+.cc5-circle.top {
+  width: 130px;
+  height: 130px;
+  top: -65px;
+  right: -65px;
+}
+
+.cc5-circle.bottom {
+  width: 200px;
+  height: 200px;
+  bottom: -45px;
+  left: -65px;
+}
+
+.cc5-welcome {
+  justify-content: space-between;
+}
+
+.cc5-welcome .cc5-brand {
+  padding: 80px 20px 35px;
+}
+
+.cc5-welcome-content {
+  background: #ffba00;
+  padding: 40px 24px 30px;
+  border-radius: 50px 50px 0 0;
+  animation: cc5Enter .8s ease both;
+}
+
+.cc5-welcome-content h3 {
+  font-size: 21px;
+  margin: 10px 0;
+}
+
+.cc5-welcome-content p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cc5-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.cc5-actions button {
+  flex: 1;
+  border: none;
+  border-radius: 35px;
+  background: #000;
+  color: white;
+  padding: 13px 8px;
+  cursor: pointer;
+}
+
+.cc5-actions button:last-child {
+  background: white;
+  color: black;
+}
+
+.cc5-auth {
+  background: #ffba00;
+}
+
+.cc5-auth-header {
+  padding: 20px 24px 35px;
+}
+
+.cc5-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cc5-topbar button {
+  border: none;
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cc5-auth-header h3 {
+  margin: 35px 0 12px;
+  font-size: 22px;
+}
+
+.cc5-auth-header p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.cc5-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 35px 22px 25px;
+  background: white;
+  border-radius: 45px 45px 0 0;
+  gap: 14px;
+  animation: cc5Enter .7s ease both;
+}
+
+.cc5-form input {
+  width: 100%;
+  padding: 17px 20px;
+  border: none;
+  border-radius: 40px;
+  background: #f6f3f3;
+  outline: none;
+  font-size: 12px;
+}
+
+.cc5-form input:focus {
+  outline: 2px solid #ffba00;
+}
+
+.cc5-forgot {
+  align-self: flex-end;
+  border: none;
+  background: transparent;
+  color: #555;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cc5-submit {
+  border: none;
+  border-radius: 40px;
+  background: #000;
+  color: white;
+  padding: 17px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cc5-social {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.cc5-social button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 16px 12px;
+  border: 1px solid #eee;
+  border-radius: 40px;
+  background: white;
+  box-shadow: 0 3px 5px #0001;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.cc5-google {
+  color: #4285f4;
+  font-size: 17px;
+}
+
+.cc5-facebook {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #4267b2;
+  color: white;
+}
+
+.cc5-form small {
+  text-align: center;
+  color: #806000;
+  font-size: 11px;
+}
+
+@keyframes cc5Enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 700px) {
+  .cc5-section {
+    gap: 30px;
+    padding: 30px 15px;
+  }
+
+  .cc5-phone {
+    width: min(100%, 300px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cc5-section * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

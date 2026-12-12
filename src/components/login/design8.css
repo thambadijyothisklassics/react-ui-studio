@@ -1,0 +1,292 @@
+
+.lg8-section,
+.lg8-section * {
+  box-sizing: border-box;
+}
+
+.lg8-section {
+  min-height: 650px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(
+    circle at 40% 30%,
+    #e4e7e7,
+    #cdd1d2 65%,
+    #bfc4c5
+  );
+  font-family: Arial, sans-serif;
+  padding: 30px 15px;
+  isolation: isolate;
+}
+
+.lg8-scene {
+  width: min(100%, 750px);
+  height: 570px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.lg8-card {
+  position: relative;
+  z-index: 5;
+  width: min(100%, 340px);
+  padding: 45px 30px;
+  border-radius: 24px;
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,.75),
+    rgba(255,255,255,.28)
+  );
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,.45);
+  box-shadow: 0 25px 60px rgba(0,0,0,.12);
+  color: #111;
+  text-align: left;
+}
+
+.lg8-card h2 {
+  font-size: 25px;
+  letter-spacing: -1px;
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+
+.lg8-card > p {
+  font-size: 12px;
+  color: #606060;
+  margin: 0 0 35px;
+}
+
+.lg8-input {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #777;
+  margin-bottom: 22px;
+}
+
+.lg8-input input {
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: #111;
+  padding: 10px 0;
+  font-size: 13px;
+}
+
+.lg8-input input::placeholder {
+  color: #444;
+}
+
+.lg8-input button {
+  background: transparent;
+  border: 0;
+  color: #777;
+  cursor: pointer;
+  padding: 0;
+}
+
+.lg8-submit {
+  width: 100%;
+  padding: 13px;
+  border: 0;
+  border-radius: 30px;
+  background: #080808;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.lg8-submit:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px #0003;
+}
+
+.lg8-card .lg8-message {
+  margin: 12px 0 0;
+  font-size: 12px;
+}
+
+/* Floating cube wrappers */
+
+.lg8-float {
+  --size: 80px;
+  position: absolute;
+  width: var(--size);
+  height: var(--size);
+  perspective: 700px;
+  pointer-events: none;
+  animation: lg8Float 5s ease-in-out infinite;
+}
+
+.lg8-cube {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateX(-25deg) rotateY(35deg);
+  animation: lg8Rotate 18s linear infinite;
+}
+
+.lg8-face {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #ffffff12;
+  background: linear-gradient(135deg,#444,#101010);
+  backface-visibility: hidden;
+}
+
+.lg8-front {
+  transform: translateZ(calc(var(--size) / 2));
+}
+
+.lg8-back {
+  transform: rotateY(180deg)
+    translateZ(calc(var(--size) / 2));
+}
+
+.lg8-right {
+  background: #111;
+  transform: rotateY(90deg)
+    translateZ(calc(var(--size) / 2));
+}
+
+.lg8-left {
+  background: #292929;
+  transform: rotateY(-90deg)
+    translateZ(calc(var(--size) / 2));
+}
+
+.lg8-top {
+  background: linear-gradient(135deg,#555,#303030);
+  transform: rotateX(90deg)
+    translateZ(calc(var(--size) / 2));
+}
+
+.lg8-bottom {
+  background: #080808;
+  transform: rotateX(-90deg)
+    translateZ(calc(var(--size) / 2));
+}
+
+/* Individual cube positions */
+
+.lg8-float-1 {
+  --size: 150px;
+  top: 7%;
+  right: 16%;
+  animation-delay: -.8s;
+}
+
+.lg8-float-2 {
+  --size: 85px;
+  top: 28%;
+  right: 10%;
+  animation-delay: -2s;
+}
+
+.lg8-float-3 {
+  --size: 110px;
+  bottom: 10%;
+  left: 30%;
+  animation-delay: -1.5s;
+}
+
+.lg8-float-4 {
+  --size: 75px;
+  bottom: 22%;
+  right: 16%;
+  animation-delay: -3s;
+}
+
+.lg8-float-5 {
+  --size: 65px;
+  top: 43%;
+  left: 14%;
+  animation-delay: -2.5s;
+}
+
+.lg8-float-6 {
+  --size: 60px;
+  bottom: 20%;
+  left: 16%;
+  animation-delay: -.5s;
+}
+
+.lg8-float-7 {
+  --size: 42px;
+  top: 15%;
+  left: 25%;
+  animation-delay: -1s;
+}
+
+.lg8-float-8 {
+  --size: 30px;
+  bottom: 10%;
+  right: 12%;
+  animation-delay: -4s;
+}
+
+@keyframes lg8Float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-25px);
+  }
+}
+
+@keyframes lg8Rotate {
+  from {
+    transform: rotateX(-25deg) rotateY(35deg);
+  }
+
+  to {
+    transform: rotateX(335deg) rotateY(395deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .lg8-section {
+    min-height: 550px;
+  }
+
+  .lg8-scene {
+    height: 490px;
+  }
+
+  .lg8-card {
+    width: min(88%, 340px);
+    padding: 35px 25px;
+  }
+
+  .lg8-float-1 {
+    --size: 95px;
+    right: 8%;
+  }
+
+  .lg8-float-3 {
+    --size: 80px;
+  }
+
+  .lg8-float-5 {
+    left: 0;
+  }
+
+  .lg8-float-2 {
+    right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lg8-float,
+  .lg8-cube {
+    animation: none;
+  }
+}
